@@ -212,6 +212,7 @@ a:hover { color: var(--accent-dark); }
 .product-card:hover { box-shadow: 0 10px 28px rgba(22, 33, 58, .12); border-color: transparent; }
 .product-thumb { position: relative; overflow: hidden; }
 .product-thumb img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; transition: transform .4s; }
+.product-thumb img.product-img-contain { object-fit: contain; background: var(--soft); }
 .product-card:hover .product-thumb img { transform: scale(1.05); }
 .badge-sale {
   position: absolute;
